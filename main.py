@@ -1,11 +1,11 @@
 import os
 
-TEXT = """Santal-style perfume, 100 g batch (inspired by, not affiliated with Le Labo)
-80 g perfumer's alcohol, 2 g distilled water, 6 g sandalwood oil, 3 g cedarwood oil, 3 g ambroxan 10% solution, 2 g orris butter 10% dilution, 1.5 g cardamom oil, 1 g violet leaf 10% dilution, 1 g leather accord, 0.5 g cypriol (papyrus) oil.
-1) Weigh everything into a clean glass bottle; add oils to the alcohol, then the water. Cap and shake 1 minute.
-2) Macerate in a dark cupboard 4 weeks, shaking daily the first week. Rest 2 more weeks to cure; the woods and ambrox deepen and the cardamom softens.
-3) Optional: chill overnight and coffee-filter into a spray bottle. Label with the date.
-Safety: patch-test a drop on the inner elbow and wait 24 hours before wearing; stop if it itches or reddens. Never apply the undiluted oils, keep away from eyes and flames, and check each material's IFRA limit for leave-on use."""
+TEXT = """Santal-style perfume, 100 g (inspired by, not affiliated with Le Labo)
+79 g perfumer's alcohol, 2 g distilled water, 7 g sandalwood oil, 3 g cedarwood oil, 4 g ambroxan 10% solution, 2 g orris butter 10% dilution (iris), 0.5 g cardamom oil, 1 g violet leaf 10% dilution, 1 g leather accord, 0.5 g cypriol (papyrus) oil.
+You need a 0.1 g scale and glass bottles.
+1) Weigh sandalwood, cedar, ambroxan, orris, leather and cypriol into the bottle; add cardamom and violet leaf last so their bright notes survive. Pour in alcohol, then water; cap, shake 1 minute.
+2) Macerate 4 weeks in a dark cupboard, shaking daily week one, then weekly; woods and ambrox deepen as cardamom softens. Chill overnight, coffee-filter into the spray bottle, label ingredients/date, cure 2 weeks, then spray, don't rub.
+Safety: patch-test a drop on the inner elbow, wait 24 hours, stop if it itches or reddens. Never apply undiluted oils; keep from eyes, flames and children; check each material's IFRA leave-on limit."""
 
 
 def main():
